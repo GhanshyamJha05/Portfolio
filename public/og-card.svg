@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#101113" />
+  <rect x="48" y="48" width="1104" height="534" stroke="#2C2F36" stroke-width="2" />
+  <line x1="48" y1="120" x2="1152" y2="120" stroke="#2C2F36" stroke-width="1.5" />
+  <rect x="76" y="74" width="14" height="14" fill="#F59E0B" />
+  <text x="104" y="88" fill="#F2F0EC" font-family="monospace" font-size="22" font-weight="600">GHANSHYAM.DEV // NEW DELHI</text>
+  <text x="76" y="250" fill="#F2F0EC" font-family="sans-serif" font-size="76" font-weight="700">Ghanshyam Jha</text>
+  <text x="76" y="316" fill="#F59E0B" font-family="monospace" font-size="26" font-weight="600">Backend Developer | Go (Golang) &amp; Python | REST APIs, Microservices, AI Agents</text>
+  <text x="76" y="395" fill="#9C9A95" font-family="sans-serif" font-size="24">MyUnione: 20%+ API Latency Cut · Sentinel · Nexus AI · Munim · Music-Cli</text>
+  <line x1="48" y1="504" x2="1152" y2="504" stroke="#2C2F36" stroke-width="1.5" />
+  <text x="76" y="550" fill="#9C9A95" font-family="monospace" font-size="21">github.com/GhanshyamJha05 · ghanshyam05.tech@gmail.com</text>
+</svg>
