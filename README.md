@@ -30,8 +30,8 @@ npm run build      # outputs static site to ./out
 
 ## Deploy on Vercel
 
-This repository is pre-configured with [`vercel.json`](vercel.json) (`framework: nextjs`, `outputDirectory: out`, security headers) and [`next.config.ts`](next.config.ts) (`output: "export"`):
+This repository is pre-configured with [`vercel.json`](vercel.json) (`framework: nextjs`, security headers) and [`next.config.ts`](next.config.ts) (`output: "export"`, auto-handled by Vercel's Next.js preset):
 
 1. Import **`GhanshyamJha05/Portfolio`** at [vercel.com/new](https://vercel.com/new).
-2. Keep the detected defaults (`npm ci` / `npm run build` / `out`) and click **Deploy**.
+2. Keep the auto-detected Next.js preset defaults (`Output Directory` left at Next.js default) and click **Deploy**.
 3. Optional: set `NEXT_PUBLIC_SITE_URL` in Vercel Project Settings if you attach a custom domain.
