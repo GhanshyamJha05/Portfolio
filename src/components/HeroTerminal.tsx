@@ -301,7 +301,7 @@ export function HeroTerminal() {
             role="tab"
             aria-selected={mode === "shell"}
             onClick={() => setMode("shell")}
-            className={`px-3 py-1 font-mono-tabular text-[11px] font-medium transition-colors ${
+            className={`px-3 py-1.5 font-mono-tabular text-xs font-medium transition-colors ${
               mode === "shell"
                 ? "bg-[#F59E0B] font-semibold text-[#101113]"
                 : "bg-[#181A1D] text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -314,7 +314,7 @@ export function HeroTerminal() {
             role="tab"
             aria-selected={mode === "nexus"}
             onClick={() => setMode("nexus")}
-            className={`border-l border-[#2C2F36] px-3 py-1 font-mono-tabular text-[11px] font-medium transition-colors ${
+            className={`border-l border-[#2C2F36] px-3 py-1.5 font-mono-tabular text-xs font-medium transition-colors ${
               mode === "nexus"
                 ? "bg-[#F59E0B] font-semibold text-[#101113]"
                 : "bg-[#181A1D] text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -324,7 +324,7 @@ export function HeroTerminal() {
           </button>
         </div>
 
-        <span className="font-mono-tabular text-[10px] text-[#9C9A95]">
+        <span className="font-mono-tabular text-xs text-[#9C9A95]">
           ghanshyam@delhi:~
         </span>
       </div>
@@ -335,7 +335,7 @@ export function HeroTerminal() {
             ref={scrollRef}
             data-lenis-prevent
             onClick={() => inputRef.current?.focus()}
-            className="h-[268px] overflow-y-auto overscroll-contain px-4 py-4 font-mono-tabular text-xs leading-relaxed sm:h-[296px]"
+            className="h-[268px] overflow-y-auto overscroll-contain px-4 py-4 font-mono-tabular text-[13px] leading-relaxed sm:h-[296px]"
           >
             {!bootDone && (
               <div className="flex items-center gap-2 text-[#F2F0EC]">
@@ -379,14 +379,14 @@ export function HeroTerminal() {
                   placeholder='type "help" or click a command below'
                   autoComplete="off"
                   spellCheck={false}
-                  className="w-full bg-transparent text-xs text-[#F2F0EC] placeholder:text-[#9C9A95] focus:outline-none"
+                  className="w-full bg-transparent text-[13px] text-[#F2F0EC] placeholder:text-[#9C9A95] focus:outline-none"
                 />
               </form>
             )}
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5 border-t border-[#2C2F36] bg-[#101113] px-3 py-2.5">
-            <span className="mr-1 font-mono-tabular text-[10px] uppercase tracking-wider text-[#9C9A95]">
+            <span className="mr-1 font-mono-tabular text-[11px] uppercase tracking-wider text-[#9C9A95]">
               Run:
             </span>
             {QUICK_COMMANDS.map((cmd) => (
@@ -394,7 +394,7 @@ export function HeroTerminal() {
                 key={cmd}
                 type="button"
                 onClick={() => execute(cmd)}
-                className="border border-[#2C2F36] bg-[#181A1D] px-2.5 py-1 font-mono-tabular text-[11px] text-[#F2F0EC] transition-colors duration-150 hover:border-[#F59E0B] hover:text-[#F59E0B] active:scale-[0.97]"
+                className="border border-[#2C2F36] bg-[#181A1D] px-2.5 py-1 font-mono-tabular text-xs text-[#F2F0EC] transition-colors duration-150 hover:border-[#F59E0B] hover:text-[#F59E0B] active:scale-[0.97]"
               >
                 {cmd}
               </button>
@@ -404,14 +404,14 @@ export function HeroTerminal() {
       ) : (
         <div className="flex h-[320px] flex-col justify-between p-4 sm:h-[348px]">
           <div className="flex items-center justify-between gap-2">
-            <span className="font-mono-tabular text-[11px] text-[#9C9A95]">
+            <span className="font-mono-tabular text-xs text-[#9C9A95]">
               FastAPI + LangGraph + Gemini + PostgreSQL + Redis
             </span>
             <button
               type="button"
               onClick={runNexusSimulation}
               disabled={isSimulating}
-              className="border border-[#F59E0B] bg-[#F59E0B] px-3 py-1 font-mono-tabular text-[11px] font-semibold text-[#101113] transition-colors hover:bg-[#F2F0EC] hover:border-[#F2F0EC] disabled:opacity-60"
+              className="border border-[#F59E0B] bg-[#F59E0B] px-3 py-1 font-mono-tabular text-xs font-semibold text-[#101113] transition-colors hover:bg-[#F2F0EC] hover:border-[#F2F0EC] disabled:opacity-60"
             >
               {isSimulating ? "Running..." : "▶ Replay Flow"}
             </button>
@@ -429,7 +429,7 @@ export function HeroTerminal() {
                       : "border-[#2C2F36] bg-[#181A1D] opacity-45"
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2 font-mono-tabular text-[11px]">
+                  <div className="flex items-center justify-between gap-2 font-mono-tabular text-xs">
                     <span className="font-semibold text-[#F2F0EC]">
                       0{item.step} · {item.node}
                     </span>
@@ -441,7 +441,7 @@ export function HeroTerminal() {
                       {active ? item.status : "WAITING"}
                     </span>
                   </div>
-                  <p className="mt-1 font-mono-tabular text-[11px] text-[#9C9A95]">
+                  <p className="mt-1 font-mono-tabular text-xs text-[#9C9A95]">
                     {item.detail}
                   </p>
                 </div>
@@ -449,7 +449,7 @@ export function HeroTerminal() {
             })}
           </div>
 
-          <p className="font-mono-tabular text-[10px] text-[#9C9A95]">
+          <p className="font-mono-tabular text-[11px] text-[#9C9A95]">
             Illustrative execution trace of Nexus AI&apos;s LangGraph multi-agent consensus flow.
           </p>
         </div>

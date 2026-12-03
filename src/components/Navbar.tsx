@@ -99,7 +99,7 @@ export function Navbar({ onOpenPalette }: { onOpenPalette: () => void }) {
                 key={item.id}
                 type="button"
                 onClick={() => handleNav(item.id)}
-                className={`relative whitespace-nowrap py-1 font-mono-tabular text-xs transition-colors duration-150 active:scale-[0.98] ${
+                className={`relative whitespace-nowrap py-1 font-mono-tabular text-[13px] transition-colors duration-150 active:scale-[0.98] ${
                   isActive
                     ? "text-[#F2F0EC]"
                     : "text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -122,7 +122,7 @@ export function Navbar({ onOpenPalette }: { onOpenPalette: () => void }) {
             type="button"
             onClick={onOpenPalette}
             aria-label="Open quick command menu"
-            className="hidden items-center gap-1.5 border border-[#2C2F36] bg-[#181A1D] px-3 py-1.5 font-mono-tabular text-xs text-[#9C9A95] transition-colors duration-150 hover:border-[#F59E0B] hover:text-[#F2F0EC] active:scale-[0.98] sm:inline-flex"
+            className="hidden items-center gap-1.5 border border-[#2C2F36] bg-[#181A1D] px-3 py-1.5 font-mono-tabular text-[13px] text-[#9C9A95] transition-colors duration-150 hover:border-[#F59E0B] hover:text-[#F2F0EC] active:scale-[0.98] sm:inline-flex"
           >
             <span>Ctrl+K</span>
           </button>
@@ -130,7 +130,7 @@ export function Navbar({ onOpenPalette }: { onOpenPalette: () => void }) {
           <a
             href={PROFILE.resumePath}
             download="Ghanshyam_Jha_Resume.pdf"
-            className="hidden items-center gap-1.5 border border-[#F59E0B] bg-[#F59E0B] px-3.5 py-1.5 font-mono-tabular text-xs font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98] sm:inline-flex"
+            className="hidden items-center gap-1.5 border border-[#F59E0B] bg-[#F59E0B] px-3.5 py-1.5 font-mono-tabular text-[13px] font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98] sm:inline-flex"
           >
             <span>Resume.pdf</span>
             <span aria-hidden="true">↓</span>

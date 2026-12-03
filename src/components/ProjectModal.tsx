@@ -79,7 +79,7 @@ export function ProjectModal({
 
         {/* Body */}
         <div className="flex-1 space-y-6 p-6">
-          <p className="text-sm leading-relaxed text-[#3E3C37] sm:text-base">
+          <p className="text-[15px] leading-relaxed text-[#3E3C37] sm:text-base">
             {project.description}
           </p>
 
@@ -122,12 +122,12 @@ export function ProjectModal({
             {tab === "architecture" ? (
               <div className="space-y-2">
                 <ProjectArchitectureDiagram projectId={project.id} />
-                <p className="font-mono-tabular text-[11px] leading-relaxed text-[#57534E]">
+                <p className="font-mono-tabular text-xs leading-relaxed text-[#57534E]">
                   Data path: {project.architectureSummary}
                 </p>
               </div>
             ) : (
-              <div className="border border-[#141413] bg-[#101113] p-4 font-mono-tabular text-xs leading-relaxed text-[#F2F0EC]">
+              <div className="border border-[#141413] bg-[#101113] p-4 font-mono-tabular text-[13px] leading-relaxed text-[#F2F0EC]">
                 {project.cliPreview.map((line, i) => (
                   <p
                     key={i}

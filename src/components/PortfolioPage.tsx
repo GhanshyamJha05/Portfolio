@@ -110,7 +110,7 @@ export function PortfolioPage() {
           aria-label="Introduction"
           className="mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 md:pb-24 md:pt-20"
         >
-          <div className="hero-fade inline-flex max-w-full flex-wrap items-center gap-2 border border-[#2C2F36] bg-[#181A1D] px-3 py-1 font-mono-tabular text-[11px] text-[#9C9A95] sm:text-xs">
+          <div className="hero-fade inline-flex max-w-full flex-wrap items-center gap-2 border border-[#2C2F36] bg-[#181A1D] px-3 py-1 font-mono-tabular text-xs text-[#9C9A95] sm:text-[13px]">
             <span className="inline-block h-2 w-2 shrink-0 bg-[#F59E0B]" />
             <span>NEW DELHI · B.TECH CSE &apos;27 · OPEN TO BACKEND &amp; AI ROLES</span>
           </div>
@@ -124,18 +124,18 @@ export function PortfolioPage() {
                 </span>
               </h1>
 
-              <p className="hero-fade font-mono-tabular mt-6 text-xs font-medium leading-relaxed text-[#F2F0EC] sm:text-sm">
+              <p className="hero-fade font-mono-tabular mt-6 text-sm font-medium leading-relaxed text-[#F2F0EC] sm:text-[15px]">
                 {PROFILE.roleTagline}
               </p>
 
-              <p className="hero-fade mt-4 max-w-[58ch] text-sm leading-relaxed text-[#9C9A95] sm:text-base">
+              <p className="hero-fade mt-4 max-w-[58ch] text-base leading-relaxed text-[#9C9A95] sm:text-[17px]">
                 {PROFILE.summary}
               </p>
 
               <div className="hero-fade mt-8 flex flex-wrap items-center gap-3">
                 <MagneticButton
                   onClick={() => scrollToSection("projects")}
-                  className="inline-flex min-h-11 items-center gap-2 border border-[#F59E0B] bg-[#F59E0B] px-5 py-2.5 font-mono-tabular text-xs font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98]"
+                  className="inline-flex min-h-11 items-center gap-2 border border-[#F59E0B] bg-[#F59E0B] px-5 py-2.5 font-mono-tabular text-[13px] font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98]"
                 >
                   <span>View Projects</span>
                   <span aria-hidden="true">↓</span>
@@ -144,7 +144,7 @@ export function PortfolioPage() {
                 <MagneticButton
                   href={PROFILE.resumePath}
                   download="Ghanshyam_Jha_Resume.pdf"
-                  className="inline-flex min-h-11 items-center gap-2 border border-[#F2F0EC] bg-[#181A1D] px-5 py-2.5 font-mono-tabular text-xs font-semibold text-[#F2F0EC] transition-colors duration-150 hover:bg-[#F2F0EC] hover:text-[#101113] active:scale-[0.98]"
+                  className="inline-flex min-h-11 items-center gap-2 border border-[#F2F0EC] bg-[#181A1D] px-5 py-2.5 font-mono-tabular text-[13px] font-semibold text-[#F2F0EC] transition-colors duration-150 hover:bg-[#F2F0EC] hover:text-[#101113] active:scale-[0.98]"
                 >
                   <span>Resume.pdf</span>
                   <span aria-hidden="true">↓</span>
@@ -152,14 +152,14 @@ export function PortfolioPage() {
 
                 <MagneticButton
                   onClick={() => scrollToSection("contact")}
-                  className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-transparent px-5 py-2.5 font-mono-tabular text-xs font-semibold text-[#9C9A95] transition-colors duration-150 hover:border-[#F2F0EC] hover:text-[#F2F0EC] active:scale-[0.98]"
+                  className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-transparent px-5 py-2.5 font-mono-tabular text-[13px] font-semibold text-[#9C9A95] transition-colors duration-150 hover:border-[#F2F0EC] hover:text-[#F2F0EC] active:scale-[0.98]"
                 >
                   <span>Contact</span>
                   <span aria-hidden="true">→</span>
                 </MagneticButton>
               </div>
 
-              <div className="hero-fade mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#2C2F36] pt-5 font-mono-tabular text-xs text-[#9C9A95]">
+              <div className="hero-fade mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#2C2F36] pt-5 font-mono-tabular text-[13px] text-[#9C9A95]">
                 <a
                   href={PROFILE.links.github}
                   target="_blank"
@@ -201,7 +201,7 @@ export function PortfolioPage() {
                 </div>
 
                 <div className="flex min-w-0 flex-1 flex-col justify-between p-3 sm:p-4">
-                  <div className="flex items-center justify-between gap-2 border-b border-[#2C2F36] pb-2 font-mono-tabular text-[10px] sm:text-[11px]">
+                  <div className="flex items-center justify-between gap-2 border-b border-[#2C2F36] pb-2 font-mono-tabular text-xs">
                     <span className="inline-flex items-center gap-1.5 truncate font-semibold uppercase tracking-wider text-[#F2F0EC]">
                       <span
                         aria-hidden="true"
@@ -212,9 +212,9 @@ export function PortfolioPage() {
                     <span className="shrink-0 text-[#4ADE80]">[ACTIVE]</span>
                   </div>
 
-                  <dl className="mt-2.5 grid grid-cols-2 gap-x-3 gap-y-2 font-mono-tabular text-[10px] sm:gap-x-4 sm:text-[11px]">
+                  <dl className="mt-2.5 grid grid-cols-2 gap-x-3 gap-y-2 font-mono-tabular text-xs sm:gap-x-4 sm:text-[13px]">
                     <div className="min-w-0">
-                      <dt className="text-[9px] uppercase tracking-wider text-[#9C9A95] sm:text-[10px]">
+                      <dt className="text-[11px] uppercase tracking-wider text-[#9C9A95]">
                         Core Stack
                       </dt>
                       <dd className="truncate font-medium text-[#F2F0EC]">
@@ -222,7 +222,7 @@ export function PortfolioPage() {
                       </dd>
                     </div>
                     <div className="min-w-0">
-                      <dt className="text-[9px] uppercase tracking-wider text-[#9C9A95] sm:text-[10px]">
+                      <dt className="text-[11px] uppercase tracking-wider text-[#9C9A95]">
                         AI Systems
                       </dt>
                       <dd className="truncate font-medium text-[#F2F0EC]">
@@ -230,7 +230,7 @@ export function PortfolioPage() {
                       </dd>
                     </div>
                     <div className="min-w-0">
-                      <dt className="text-[9px] uppercase tracking-wider text-[#9C9A95] sm:text-[10px]">
+                      <dt className="text-[11px] uppercase tracking-wider text-[#9C9A95]">
                         MyUnione
                       </dt>
                       <dd className="truncate font-medium text-[#F59E0B]">
@@ -238,7 +238,7 @@ export function PortfolioPage() {
                       </dd>
                     </div>
                     <div className="min-w-0">
-                      <dt className="text-[9px] uppercase tracking-wider text-[#9C9A95] sm:text-[10px]">
+                      <dt className="text-[11px] uppercase tracking-wider text-[#9C9A95]">
                         Degree
                       </dt>
                       <dd className="truncate font-medium text-[#F2F0EC]">
@@ -293,7 +293,7 @@ export function PortfolioPage() {
               </div>
 
               <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
-                <div className="min-w-0 space-y-4 text-base leading-relaxed text-[#3E3C37] lg:col-span-7">
+                <div className="min-w-0 space-y-4 text-base leading-relaxed text-[#3E3C37] sm:text-[17px] lg:col-span-7">
                   <p className="font-display text-xl font-semibold leading-snug text-[#141413] sm:text-2xl">
                     B.Tech CSE undergraduate in New Delhi shipping Go CLI tools, REST APIs, and multi-agent Python services.
                   </p>
@@ -339,10 +339,10 @@ export function PortfolioPage() {
                         {stat.value}
                       </span>
                       <div className="mt-4">
-                        <p className="text-sm font-semibold text-[#141413]">
+                        <p className="text-[15px] font-semibold text-[#141413]">
                           {stat.label}
                         </p>
-                        <p className="mt-0.5 font-mono-tabular text-[11px] text-[#57534E]">
+                        <p className="mt-0.5 font-mono-tabular text-xs text-[#57534E]">
                           {stat.note}
                         </p>
                       </div>
@@ -384,12 +384,12 @@ export function PortfolioPage() {
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D0CBC0] pb-3">
                       <h3 className="font-display text-lg font-bold text-[#141413]">
-                        <span className="font-mono-tabular mr-2 text-xs text-[#B45309]">
+                        <span className="font-mono-tabular mr-2 text-[13px] text-[#B45309]">
                           [{group.index}]
                         </span>
                         {group.label}
                       </h3>
-                      <span className="font-mono-tabular text-[11px] text-[#57534E]">
+                      <span className="font-mono-tabular text-xs text-[#57534E]">
                         {group.command}
                       </span>
                     </div>
@@ -398,7 +398,7 @@ export function PortfolioPage() {
                       {group.items.map((skill) => (
                         <span
                           key={skill}
-                          className="border border-[#D0CBC0] bg-[#EAE6DD] px-2.5 py-1 font-mono-tabular text-xs text-[#141413] transition-colors duration-150 hover:border-[#141413]"
+                          className="border border-[#D0CBC0] bg-[#EAE6DD] px-2.5 py-1 font-mono-tabular text-[13px] text-[#141413] transition-colors duration-150 hover:border-[#141413]"
                         >
                           {skill}
                         </span>
@@ -445,13 +445,13 @@ export function PortfolioPage() {
                   >
                     <div className="flex flex-col justify-between border-b border-[#D0CBC0] bg-[#141413] p-6 text-[#F2F0EC] sm:p-8 lg:col-span-4 lg:border-b-0 lg:border-r lg:border-[#2C2F36]">
                       <div>
-                        <span className="font-mono-tabular text-xs uppercase tracking-wider text-[#F59E0B]">
+                        <span className="font-mono-tabular text-[13px] uppercase tracking-wider text-[#F59E0B]">
                           {exp.period} · {exp.mode}
                         </span>
                         <h3 className="font-display mt-2 text-2xl font-bold text-[#F2F0EC]">
                           {exp.company}
                         </h3>
-                        <p className="mt-1 text-sm text-[#9C9A95]">
+                        <p className="mt-1 text-[15px] text-[#9C9A95]">
                           {exp.role}
                         </p>
                       </div>
@@ -460,7 +460,7 @@ export function PortfolioPage() {
                         <span className="font-display text-4xl font-extrabold text-[#F59E0B]">
                           {exp.impact}
                         </span>
-                        <p className="font-mono-tabular mt-1 text-xs text-[#F2F0EC]">
+                        <p className="font-mono-tabular mt-1 text-[13px] text-[#F2F0EC]">
                           {exp.impactLabel}
                         </p>
                       </div>
@@ -471,7 +471,7 @@ export function PortfolioPage() {
                         {exp.bullets.map((bullet) => (
                           <li
                             key={bullet}
-                            className="flex items-start gap-3 text-sm leading-relaxed text-[#3E3C37] sm:text-base"
+                            className="flex items-start gap-3 text-[15px] leading-relaxed text-[#3E3C37] sm:text-[17px]"
                           >
                             <span
                               aria-hidden="true"
@@ -516,7 +516,7 @@ export function PortfolioPage() {
                     className="grid grid-cols-1 gap-4 p-6 transition-colors duration-150 hover:bg-[#EAE6DD]/60 lg:grid-cols-12"
                   >
                     <div className="min-w-0 lg:col-span-4">
-                      <div className="flex flex-wrap items-center gap-2 font-mono-tabular text-xs">
+                      <div className="flex flex-wrap items-center gap-2 font-mono-tabular text-[13px]">
                         <span className="font-semibold text-[#B45309]">
                           [{item.index}]
                         </span>
@@ -524,23 +524,23 @@ export function PortfolioPage() {
                         <span className="text-[#D0CBC0]">/</span>
                         <span className="text-[#3E3C37]">{item.category}</span>
                       </div>
-                      <h3 className="font-display mt-2 text-lg font-bold text-[#141413]">
+                      <h3 className="font-display mt-2 text-xl font-bold text-[#141413]">
                         {item.title}
                       </h3>
-                      <p className="font-mono-tabular mt-1 text-xs font-medium text-[#B45309]">
+                      <p className="font-mono-tabular mt-1 text-[13px] font-medium text-[#B45309]">
                         {item.highlight}
                       </p>
                     </div>
 
                     <div className="min-w-0 lg:col-span-8">
-                      <p className="text-sm leading-relaxed text-[#3E3C37]">
+                      <p className="text-[15px] leading-relaxed text-[#3E3C37] sm:text-base">
                         {item.details}
                       </p>
                       <div className="mt-3 flex flex-wrap gap-1.5">
                         {item.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="border border-[#D0CBC0] bg-[#EAE6DD] px-2 py-0.5 font-mono-tabular text-[11px] text-[#141413]"
+                            className="border border-[#D0CBC0] bg-[#EAE6DD] px-2.5 py-0.5 font-mono-tabular text-xs text-[#141413]"
                           >
                             {tag}
                           </span>
@@ -576,30 +576,30 @@ export function PortfolioPage() {
                 <div className="min-w-0 p-6 sm:p-8 lg:col-span-8">
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div>
-                      <span className="font-mono-tabular text-xs font-semibold uppercase tracking-wider text-[#B45309]">
+                      <span className="font-mono-tabular text-[13px] font-semibold uppercase tracking-wider text-[#B45309]">
                         Bachelor of Technology
                       </span>
                       <h3 className="font-display mt-2 text-2xl font-bold text-[#141413]">
                         {EDUCATION.degree}
                       </h3>
-                      <p className="mt-1 text-sm text-[#3E3C37]">
+                      <p className="mt-1 text-base text-[#3E3C37]">
                         {EDUCATION.institution}
                       </p>
                     </div>
-                    <span className="font-mono-tabular text-xs font-semibold text-[#141413]">
+                    <span className="font-mono-tabular text-[13px] font-semibold text-[#141413]">
                       {EDUCATION.period}
                     </span>
                   </div>
 
                   <div className="mt-6 border-t border-[#D0CBC0] pt-5">
-                    <p className="font-mono-tabular text-xs uppercase tracking-wider text-[#57534E]">
+                    <p className="font-mono-tabular text-[13px] uppercase tracking-wider text-[#57534E]">
                       Coursework
                     </p>
                     <div className="mt-3 flex flex-wrap gap-2">
                       {EDUCATION.coursework.map((course) => (
                         <span
                           key={course}
-                          className="border border-[#D0CBC0] bg-[#EAE6DD] px-3 py-1.5 font-mono-tabular text-xs text-[#141413]"
+                          className="border border-[#D0CBC0] bg-[#EAE6DD] px-3 py-1.5 font-mono-tabular text-[13px] text-[#141413]"
                         >
                           {course}
                         </span>
@@ -610,7 +610,7 @@ export function PortfolioPage() {
 
                 <div className="min-w-0 flex flex-col justify-between border-t border-[#D0CBC0] bg-[#EAE6DD] p-6 sm:p-8 lg:col-span-4 lg:border-l lg:border-t-0">
                   <div>
-                    <p className="font-mono-tabular text-xs uppercase tracking-wider text-[#57534E]">
+                    <p className="font-mono-tabular text-[13px] uppercase tracking-wider text-[#57534E]">
                       Languages
                     </p>
                     <div className="mt-4 divide-y divide-[#D0CBC0] border border-[#D0CBC0] bg-[#F5F3EE]">
@@ -619,10 +619,10 @@ export function PortfolioPage() {
                           key={lang.name}
                           className="flex items-center justify-between px-4 py-3"
                         >
-                          <span className="text-sm font-medium text-[#141413]">
+                          <span className="text-base font-medium text-[#141413]">
                             {lang.name}
                           </span>
-                          <span className="font-mono-tabular text-xs font-semibold text-[#B45309]">
+                          <span className="font-mono-tabular text-[13px] font-semibold text-[#B45309]">
                             {lang.level}
                           </span>
                         </div>
@@ -630,7 +630,7 @@ export function PortfolioPage() {
                     </div>
                   </div>
 
-                  <p className="mt-6 font-mono-tabular text-xs text-[#3E3C37]">
+                  <p className="mt-6 font-mono-tabular text-[13px] text-[#3E3C37]">
                     Based in {PROFILE.location}
                   </p>
                 </div>
@@ -660,14 +660,14 @@ export function PortfolioPage() {
                     &amp; reliable agents.
                   </span>
                 </h2>
-                <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#9C9A95] sm:text-base">
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-[#9C9A95] sm:text-[17px]">
                   Targeting Backend Developer, Go Developer, Python Developer, and AI/Agent Engineer internships and entry-level roles. Email and social channels below (phone number omitted from public page).
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
                   <MagneticButton
                     href={`mailto:${PROFILE.email}`}
-                    className="inline-flex min-h-11 items-center gap-2 border border-[#F59E0B] bg-[#F59E0B] px-5 py-2.5 font-mono-tabular text-xs font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98]"
+                    className="inline-flex min-h-11 items-center gap-2 border border-[#F59E0B] bg-[#F59E0B] px-5 py-2.5 font-mono-tabular text-[13px] font-semibold text-[#101113] transition-colors duration-150 hover:bg-[#F2F0EC] hover:border-[#F2F0EC] active:scale-[0.98]"
                   >
                     <span>{PROFILE.email}</span>
                     <span aria-hidden="true">↗</span>
@@ -676,7 +676,7 @@ export function PortfolioPage() {
                   <button
                     type="button"
                     onClick={copyEmail}
-                    className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-[#101113] px-4 py-2.5 font-mono-tabular text-xs text-[#F2F0EC] transition-colors duration-150 hover:border-[#F59E0B] active:scale-[0.98]"
+                    className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-[#101113] px-4 py-2.5 font-mono-tabular text-[13px] text-[#F2F0EC] transition-colors duration-150 hover:border-[#F59E0B] active:scale-[0.98]"
                   >
                     {copiedEmail ? "Copied to clipboard" : "Copy Email"}
                   </button>
@@ -684,7 +684,7 @@ export function PortfolioPage() {
                   <a
                     href={PROFILE.resumePath}
                     download="Ghanshyam_Jha_Resume.pdf"
-                    className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-transparent px-4 py-2.5 font-mono-tabular text-xs text-[#F2F0EC] transition-colors duration-150 hover:border-[#F2F0EC] active:scale-[0.98]"
+                    className="inline-flex min-h-11 items-center gap-2 border border-[#2C2F36] bg-transparent px-4 py-2.5 font-mono-tabular text-[13px] text-[#F2F0EC] transition-colors duration-150 hover:border-[#F2F0EC] active:scale-[0.98]"
                   >
                     <span>Resume.pdf ↓</span>
                   </a>

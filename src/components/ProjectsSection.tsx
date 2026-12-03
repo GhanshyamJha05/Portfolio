@@ -94,7 +94,7 @@ export function ProjectsSection({
                   key={f.id}
                   type="button"
                   onClick={() => setFilter(f.id)}
-                  className={`whitespace-nowrap px-3.5 py-2 font-mono-tabular text-xs font-medium transition-colors duration-150 ${
+                  className={`whitespace-nowrap px-3.5 py-2 font-mono-tabular text-[13px] font-medium transition-colors duration-150 ${
                     idx > 0 ? "border-l border-[#2C2F36]" : ""
                   } ${
                     active
@@ -137,10 +137,10 @@ export function ProjectsSection({
               >
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="font-mono-tabular text-xs font-semibold text-[#F59E0B]">
+                    <span className="font-mono-tabular text-[13px] font-semibold text-[#F59E0B]">
                       [{project.index}]
                     </span>
-                    <span className="border border-[#2C2F36] bg-[#181A1D] px-2.5 py-0.5 font-mono-tabular text-[11px] text-[#F2F0EC]">
+                    <span className="border border-[#2C2F36] bg-[#181A1D] px-2.5 py-0.5 font-mono-tabular text-xs text-[#F2F0EC]">
                       {project.badge}
                     </span>
                   </div>
@@ -149,7 +149,7 @@ export function ProjectsSection({
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="break-all font-mono-tabular text-xs text-[#9C9A95] underline decoration-[#2C2F36] underline-offset-4 transition-colors hover:text-[#F59E0B] hover:decoration-[#F59E0B] sm:break-normal"
+                    className="break-all font-mono-tabular text-[13px] text-[#9C9A95] underline decoration-[#2C2F36] underline-offset-4 transition-colors hover:text-[#F59E0B] hover:decoration-[#F59E0B] sm:break-normal"
                   >
                     github.com/{project.repoSlug} ↗
                   </a>
@@ -161,7 +161,7 @@ export function ProjectsSection({
                     <h3 className="font-display text-2xl font-bold tracking-tight text-[#F2F0EC] sm:text-3xl">
                       {project.name}
                     </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#9C9A95] sm:text-base">
+                    <p className="mt-2.5 text-[15px] leading-relaxed text-[#9C9A95] sm:text-base">
                       {project.tagline}
                     </p>
 
@@ -169,7 +169,7 @@ export function ProjectsSection({
                       {project.stack.map((tech) => (
                         <span
                           key={tech}
-                          className="border border-[#2C2F36] bg-[#101113] px-2.5 py-1 font-mono-tabular text-[11px] text-[#F2F0EC]"
+                          className="border border-[#2C2F36] bg-[#101113] px-2.5 py-1 font-mono-tabular text-xs text-[#F2F0EC]"
                         >
                           {tech}
                         </span>
@@ -180,7 +180,7 @@ export function ProjectsSection({
                       <button
                         type="button"
                         onClick={() => onSelectProject(project)}
-                        className="inline-flex min-h-10 items-center gap-2 border border-[#F2F0EC] bg-[#F2F0EC] px-4 py-2 font-mono-tabular text-xs font-semibold text-[#101113] transition-colors duration-150 hover:border-[#F59E0B] hover:bg-[#F59E0B] active:scale-[0.98]"
+                        className="inline-flex min-h-10 items-center gap-2 border border-[#F2F0EC] bg-[#F2F0EC] px-4 py-2 font-mono-tabular text-[13px] font-semibold text-[#101113] transition-colors duration-150 hover:border-[#F59E0B] hover:bg-[#F59E0B] active:scale-[0.98]"
                       >
                         <span>Inspect Case Study</span>
                         <span aria-hidden="true">→</span>
@@ -203,7 +203,7 @@ export function ProjectsSection({
                             role="tab"
                             aria-selected={viewMode === "arch"}
                             onClick={() => setViewMode("arch")}
-                            className={`px-3 py-1 font-mono-tabular text-[11px] transition-colors ${
+                            className={`px-3 py-1 font-mono-tabular text-xs transition-colors ${
                               viewMode === "arch"
                                 ? "bg-[#F59E0B] font-semibold text-[#101113]"
                                 : "bg-[#181A1D] text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -216,7 +216,7 @@ export function ProjectsSection({
                             role="tab"
                             aria-selected={viewMode === "demo"}
                             onClick={() => setViewMode("demo")}
-                            className={`border-l border-[#2C2F36] px-3 py-1 font-mono-tabular text-[11px] transition-colors ${
+                            className={`border-l border-[#2C2F36] px-3 py-1 font-mono-tabular text-xs transition-colors ${
                               viewMode === "demo"
                                 ? "bg-[#F59E0B] font-semibold text-[#101113]"
                                 : "bg-[#181A1D] text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -245,7 +245,7 @@ export function ProjectsSection({
                                 role="tab"
                                 aria-selected={sentinelMode === mode.key}
                                 onClick={() => setSentinelMode(mode.key)}
-                                className={`px-2.5 py-1 font-mono-tabular text-[10px] transition-colors ${
+                                className={`px-2.5 py-1 font-mono-tabular text-[11px] transition-colors ${
                                   mIdx > 0 ? "border-l border-[#2C2F36]" : ""
                                 } ${
                                   sentinelMode === mode.key
@@ -292,7 +292,7 @@ export function ProjectsSection({
                           {nodes.length > 0 && selectedNode && (
                             <div className="border border-[#2C2F36] bg-[#101113] p-3">
                               <div className="flex flex-wrap items-center gap-1.5">
-                                <span className="mr-1 font-mono-tabular text-[10px] uppercase tracking-wider text-[#9C9A95]">
+                                <span className="mr-1 font-mono-tabular text-[11px] uppercase tracking-wider text-[#9C9A95]">
                                   Node:
                                 </span>
                                 {nodes.map((node) => (
@@ -300,7 +300,7 @@ export function ProjectsSection({
                                     key={node.id}
                                     type="button"
                                     onClick={() => setNode(node.id)}
-                                    className={`border px-2.5 py-1 font-mono-tabular text-[11px] transition-colors ${
+                                    className={`border px-2.5 py-1 font-mono-tabular text-xs transition-colors ${
                                       selectedNode.id === node.id
                                         ? "border-[#F59E0B] bg-[#F59E0B] font-semibold text-[#101113]"
                                         : "border-[#2C2F36] bg-[#181A1D] text-[#9C9A95] hover:text-[#F2F0EC]"
@@ -310,7 +310,7 @@ export function ProjectsSection({
                                   </button>
                                 ))}
                               </div>
-                              <p className="mt-2.5 font-mono-tabular text-xs leading-relaxed text-[#F2F0EC]">
+                              <p className="mt-2.5 font-mono-tabular text-[13px] leading-relaxed text-[#F2F0EC]">
                                 <span className="text-[#4ADE80]">
                                   [{selectedNode.sublabel}]
                                 </span>{" "}
@@ -320,7 +320,7 @@ export function ProjectsSection({
                           )}
                         </div>
                       ) : project.id === "sentinel" ? (
-                        <div className="overflow-x-auto p-4 font-mono-tabular text-[11px] leading-relaxed">
+                        <div className="overflow-x-auto p-4 font-mono-tabular text-xs leading-relaxed">
                           <p className="whitespace-pre text-[#F59E0B]">
                             {activeSentinel.command}
                           </p>
@@ -344,8 +344,8 @@ export function ProjectsSection({
                           </div>
                         </div>
                       ) : project.id === "munim" ? (
-                        <div className="p-4 font-mono-tabular text-xs">
-                          <p className="text-[11px] text-[#F59E0B]">
+                        <div className="p-4 font-mono-tabular text-[13px]">
+                          <p className="text-xs text-[#F59E0B]">
                             {activeMunim.header}
                           </p>
                           <div className="mt-3 divide-y divide-[#2C2F36] border border-[#2C2F36] bg-[#101113]">
@@ -356,12 +356,12 @@ export function ProjectsSection({
                               >
                                 <div>
                                   <p className="text-[#F2F0EC]">{row.item}</p>
-                                  <p className="text-[11px] text-[#9C9A95]">
+                                  <p className="text-xs text-[#9C9A95]">
                                     {row.qty} · {row.rate}
                                   </p>
                                 </div>
                                 <span
-                                  className={`text-[11px] ${
+                                  className={`text-xs ${
                                     row.alert.includes("+")
                                       ? "text-[#F59E0B]"
                                       : "text-[#4ADE80]"
@@ -372,12 +372,12 @@ export function ProjectsSection({
                               </div>
                             ))}
                           </div>
-                          <p className="mt-3 text-[11px] text-[#4ADE80]">
+                          <p className="mt-3 text-xs text-[#4ADE80]">
                             {activeMunim.dues}
                           </p>
                         </div>
                       ) : (
-                        <div className="overflow-x-auto p-4 font-mono-tabular text-xs leading-relaxed">
+                        <div className="overflow-x-auto p-4 font-mono-tabular text-[13px] leading-relaxed">
                           {project.cliPreview.map((line, i) => (
                             <p
                               key={i}
