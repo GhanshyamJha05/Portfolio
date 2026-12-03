@@ -1,6 +1,6 @@
 # Ghanshyam Jha — Portfolio
 
-Single-page engineering portfolio for **Ghanshyam Jha** — Backend Developer (`Go` & `Python`) and AI Agent Engineer based in New Delhi, India (B.Tech CSE '27, Kanpur Institute of Technology).
+Single-page engineering portfolio for **Ghanshyam Jha** — Backend Developer (`Go` & `Python`) and AI Agent Engineer , India (B.Tech CSE '27, Kanpur Institute of Technology).
 
 Built with **Next.js 15 (Static Export)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **GSAP**, and **Lenis** with pinned dependency versions in [`package.json`](package.json).
 
