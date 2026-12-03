@@ -30,7 +30,7 @@ export const PROFILE = {
     "B.Tech CSE student (graduating 2027) building backend services in Go and Python. Cut API response times by over 20% at MyUnione by fixing slow database queries and adding caching. Built three Go command-line tools and a Python multi-agent platform, has 6 merged open-source pull requests, and built five local-AI projects for the Hacktoberfest 2026 challenges on DEV.",
   links: {
     github: "https://github.com/GhanshyamJha05",
-    linkedin: "https://www.linkedin.com/in/ghanshyam-jha-b96773a2",
+    linkedin: "https://www.linkedin.com/in/ghanshyam-jha-b967732a2",
     dev: "https://dev.to/ghanshyam_jha",
   },
 } as const;
@@ -794,6 +794,7 @@ export const EDUCATION = {
   degree: "B.Tech, Computer Science and Engineering",
   institution: "Kanpur Institute of Technology, Kanpur, UP",
   period: "2023 – 2027",
+  cgpa: "8.15 (till 6th semester)",
   coursework: [
     "Data Structures and Algorithms",
     "Backend Development",

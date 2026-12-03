@@ -585,6 +585,9 @@ export function PortfolioPage() {
                       <p className="mt-1 text-base text-[#3E3C37]">
                         {EDUCATION.institution}
                       </p>
+                      <p className="mt-2 font-mono-tabular text-[13px] font-semibold text-[#B45309]">
+                        CGPA: {EDUCATION.cgpa}
+                      </p>
                     </div>
                     <span className="font-mono-tabular text-[13px] font-semibold text-[#141413]">
                       {EDUCATION.period}

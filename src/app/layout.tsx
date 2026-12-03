@@ -110,7 +110,7 @@ const jsonLd = {
   },
   sameAs: [
     "https://github.com/GhanshyamJha05",
-    "https://www.linkedin.com/in/ghanshyam-jha-b96773a2",
+    "https://www.linkedin.com/in/ghanshyam-jha-b967732a2",
     "https://dev.to/ghanshyam_jha",
   ],
   knowsAbout: [
